@@ -486,3 +486,5 @@ $RECYCLE.BIN/
  
 backups/
 scripts/backup/env.local.ps1
+
+!scripts/backup/
